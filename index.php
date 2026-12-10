@@ -218,7 +218,7 @@ find backups/ \
     <script>
       var editor = ace.edit("input");
       editor.session.setMode("ace/mode/sh");
-      editor.session.setOptions({"tabSize": 8, "useSoftTab": false});
+      editor.session.setOptions({"tabSize": 8, "useSoftTabs": false});
       editor.setFontSize(12);
       editor.on("change", editorChangeHandler);
 
